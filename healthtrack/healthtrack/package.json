@@ -1,0 +1,16 @@
+{
+  "name": "healthtrack",
+  "version": "1.0.0",
+  "description": "Patient symptom logging, tracking, and 30-day trend visualization web application for HealthTrack.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "dev": "node --no-warnings --watch src/server.js",
+    "seed": "node --no-warnings src/seed.js",
+    "test": "node --no-warnings --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT"
+}
